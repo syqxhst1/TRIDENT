@@ -1,64 +1,63 @@
-# TRIDENT v1.0
+# TRIDENT
 
-**Geometry-Aware Field Reconstruction from Sparse Sensors with Inference-Time Physics and Adaptive Sensing**  
-Yongqiang Sun, Tao Chen, Daobin Luo, Weishan Zhang, Wenbin Liu, Xiaoli Li, Wei Zhang · KDD 2027 · [paper DOI](https://doi.org/10.1145/3862868.3871696)
+Code and archived results for our KDD 2027 paper:
 
-TRIDENT-IP maps a set of sparse measurements to a field and uncertainty estimates. A training-only test decides whether to refine the latent state using the physical residual. The weights stay frozen at inference.
+**TRIDENT: Geometry-Aware Field Reconstruction from Sparse Sensors with Inference-Time Physics and Adaptive Sensing**  
+Yongqiang Sun, Tao Chen, Daobin Luo, Weishan Zhang, Wenbin Liu, Xiaoli Li, Wei Zhang  
+KDD 2027 · Paper: https://doi.org/10.1145/3862868.3871696 · Archived release (v1.0): https://doi.org/10.5281/zenodo.25454685
 
-## Reproduce Tables 1–10 and Figure 3
+TRIDENT reconstructs a physical field, with uncertainty estimates, from a few point sensors. Physics is used only at inference time: if a quick residual-validity check on the training data passes, the latent state of each test instance is refined with the PDE residual while the trained weights stay fixed. The same backbone also chooses where to place additional sensors.
 
-Run inside the extracted release directory. **No training, GPU, dataset, checkpoint, network service or LaTeX installation is needed for replay.** Tables need only the Python 3.10+ standard library. Figure 3 also needs Matplotlib. Installation of packages requires an index or local wheels.
+## Reproducing Tables 1–10 and Figure 3
+
+The saved results in `results/` are enough to regenerate Tables 1–10 and Figure 3 of the paper; no GPU, dataset or training is needed. `make_tables.py` needs only the Python standard library (Python 3.10 or newer), and `make_figures.py` also needs Matplotlib.
 
 ```sh
-python verify.py
-python make_tables.py
+python verify.py          # optional: checks the file checksums and indexes
+python make_tables.py     # writes generated/tables.md and table_01.csv ... table_10.csv
 python -m pip install -r requirements-figures.txt
-python make_figures.py
+python make_figures.py    # writes generated/coverage_law.png (Figure 3)
 ```
 
-- `verify.py` checks the SHA-256 manifest, both indexes and recipe dependencies; it is optional for replay. `generated/tables.md` is the text printed by `make_tables.py`. Each table also has its own `table_01.csv` through `table_10.csv`. `statistics.json` preserves values before display formatting.
-- `generated/coverage_law.png` is Figure 3. `coverage_law.csv` contains all 33 distinct plotted points, including the two Darcy controls. This is a redrawing from measurements, not a copy of a stored bitmap. Rendering can vary slightly by font and backend.
-- To change locations pass `--results results --out generated` to either script. Both read the saved experiment files directly. The indexes are for navigation, not a second table of answers. Keep the supplied directory structure.
-- Figures 1 and 2 are conceptual illustrations, not numerical plots. The scope of these scripts is **all ten tables and Figure 3**, not those illustrations or reconstruction of individual field images.
-- See [protocol and run selection](PROTOCOL.md) for exact estimators, missing values, display precision and historical limitations. The archived results include additional experiments not used by these tables. Do not average every run with a similar name.
+`generated/statistics.json` and `generated/coverage_law.csv` keep the values before rounding. Both scripts accept `--results` and `--out` if you move the folders. Figures 1 and 2 of the paper are schematic illustrations and are not generated here.
 
-## Installation for new experiments
+`results/` also contains runs that the paper does not use, so please do not average all runs with similar names. [PROTOCOL.md](PROTOCOL.md) lists the runs behind each table, how each number is computed, and which settings could not be fully recovered from our records.
 
-Use Python 3.11, a CUDA-capable PyTorch build appropriate to the machine, and sufficient memory for the chosen grid. A reference environment, not a hardware-independent lockfile, is provided.
+## Installation
+
+For training and new experiments we used Python 3.11 and PyTorch with CUDA:
 
 ```sh
 conda env create -f environment.yml
 conda activate trident-release
-python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 python -m unittest discover -s tests
 ```
 
-Alternatively create a fresh virtual environment and install `python -m pip install -r requirements.txt`. Use the [PyTorch installation selector](https://pytorch.org/get-started/locally/) if you need a platform-specific torch wheel. An inexpensive synthetic check is:
+Alternatively, run `python -m pip install -r requirements.txt` in a fresh virtual environment, choosing the PyTorch build for your machine at https://pytorch.org/get-started/locally/. A quick check on synthetic data:
 
 ```sh
 python Experiments/run_reconstruction.py --demo --pde adv1d --steps 2 --n 32 --batch 2 --n_sensors 20 --eval_fields 1 --methods nophys --no_baselines --no_pinn
 ```
 
-## Launch configurations
+## Re-running the experiments
 
-[configs/targets.json](configs/targets.json) maps each table number, `figure_3` and `controls` to the records in [configs/runs.json](configs/runs.json). Each recipe contains an argument vector, saved output path relative to `results/Experiments/`, dependency and provenance notes. Keys are identifiers; GPU suffixes do not select devices. These are **rerun recipes**, not proof of original command lines.
+`configs/runs.json` holds the settings of every run behind the tables, and `configs/targets.json` groups them by table (plus `figure_3` and `controls`). The settings were reconstructed from our logs; they are not verbatim copies of the original commands (see PROTOCOL.md). Suffixes such as `_g5090` in run names only record which machine ran the job. `launch.py` prints the commands and runs them only with `--execute`:
 
 ```sh
-python launch.py 1
+python launch.py 1                                   # print the commands for Table 1
 python launch.py 3 figure_3
-python launch.py 7 --pde adv1d
 python launch.py 8 --pde darcy2d --data-dir DATA --execute
 ```
 
-Only `--execute` runs jobs. The launcher prints each resolved command, schedules prerequisite training before checkpoint evaluations, and writes to `runs/`, never to `results/`. Only outputs with a launcher-created `.complete` marker are skipped. Inspect interrupted jobs or use a fresh extraction before retrying. Configure GPU visibility in your shell. Use `--pde` to run one dataset, e.g. to omit restricted inputs. Training all targets can take considerable GPU time. The supplied JSON is sufficient to check every reported table without that expense.
+New outputs go to `runs/`; `results/` is never overwritten. Finished jobs (marked `.complete`) are skipped on a second call, and `--pde` restricts a call to one dataset. Training everything takes a lot of GPU time.
 
-`Experiments/run_reconstruction.py` runs the learned models, classical baselines and training-time physics controls. `run_active_sensing.py` evaluates acquisition. `analyze_fire.py` reports case-stratified metrics. `rebuttal_eval.py` covers UQ, residual sweeps, forced-on refinement stress tests and timing. `tridentlib/` implements the models, operators, data loading and training. The optional Bash queues in `rebuttal/` preserve additional controls; they use their own checkpoint defaults, not the exact paper-run selections. For the tables use `launch.py`.
+Main scripts: `Experiments/run_reconstruction.py` (models, baselines and training-time physics), `Experiments/run_active_sensing.py` (sensor placement), `Experiments/analyze_fire.py` (tunnel-fire metrics) and `Experiments/rebuttal_eval.py` (uncertainty, residual checks, refinement and timing). The models and training code are in `tridentlib/`. The shell scripts in `rebuttal/` are the job queues we used for additional controls; their checkpoint defaults differ from the paper runs, so use `launch.py` to reproduce the tables.
 
-## Data access for training only
+## Data
 
-Set up `DATA/` in the package root or use `launch.py ... --data-dir PATH`. Keep one matching file per task in this directory. Keep other viscosities, versions and 3D data in separate subdirectories so automatic file selection cannot silently change the task.
+The datasets are needed only for training. Put them in `DATA/` in this folder, or pass `--data-dir`. The loader finds files by name, so keep only the files below directly in `DATA/` and put other versions (other viscosities, 3D data) in subfolders.
 
-**PDEBench.** Use the [official DaRUS data collection](https://doi.org/10.18419/darus-2986) or the [PDEBench download tools](https://github.com/pdebench/PDEBench/tree/main/pdebench/data_download). Search for and retain the filenames below. Follow the upstream dataset terms and cite Takamoto et al. (2022).
+**PDEBench.** Download from [DaRUS](https://doi.org/10.18419/darus-2986) or with the [PDEBench download scripts](https://github.com/pdebench/PDEBench/tree/main/pdebench/data_download); please follow the PDEBench terms and cite Takamoto et al. (2022).
 
 | Task | File |
 |---|---|
@@ -69,12 +68,25 @@ Set up `DATA/` in the package root or use `launch.py ... --data-dir PATH`. Keep 
 | Shallow water | `2D_rdb_NA_NA.h5` |
 | Compressible CFD | `2D_CFD_Rand_M0.1_Eta0.01_Zeta0.01_periodic_128_Train.hdf5` |
 
-`reacdiff1d` is the one-dimensional space-time problem, not the two-dimensional diffusion–reaction file. `cfdtemp2d` uses a pressure/density temperature proxy, not the tunnel-fire corpus.
+`reacdiff1d` is the one-dimensional reaction–diffusion problem, not the two-dimensional diffusion–reaction file. `cfdtemp2d` reconstructs the temperature proxy pressure/density from the CFD file; it is unrelated to the tunnel-fire data.
 
-**ERA5.** In the [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=download) sign in, accept the provider's terms, select reanalysis, 2 m temperature, hourly, January–November 2025 inclusive, North/West/South/East = 55/70/20/140 degrees. Use the 0.25° grid. Export as NetCDF-4 or convert to it, merging chunks chronologically with no missing or duplicate hours. Put `data_stream-oper_stepType-instant.nc` in `DATA/` with `t2m` in kelvin ordered time × latitude × longitude, 141 × 281 points north to south, beginning 2025-01-01 00:00 UTC. The code uses the first 6,000 or 8,000 frames. The later part of the original download is not needed. Credit [ERA5 hourly data on single levels](https://doi.org/10.24381/cds.adbb2d47).
+**ERA5.** From the [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=download): reanalysis, 2 m temperature, hourly, 1 January to 30 November 2025, area 55°N–20°N and 70°E–140°E on the 0.25° grid. Merge the downloads in time order, without gaps or duplicate hours, into one NetCDF-4 file named `data_stream-oper_stepType-instant.nc`, with `t2m` in kelvin ordered time × latitude × longitude (141 × 281, north to south, starting 2025-01-01 00:00 UTC). The code uses the first 6,000 or 8,000 hours. Please credit [ERA5 hourly data on single levels](https://doi.org/10.24381/cds.adbb2d47).
 
-**Tunnel fire.** These third-party simulation fields are **not distributed**. Request access through the paper's corresponding author for referral to the original provider, describing the intended research use. Access requires the provider's approval and compliance with its access, use and redistribution conditions; access is not guaranteed. Neither license below grants rights to the corpus. Authorized users place the original case files under `DATA/fireData/`. The temperature loader reads channel 0, excludes coordinate slots and deduplicates before the case-wise split. The included JSON contains evaluation statistics, not raw fields.
+**Tunnel fire.** These simulation data are not included in this release; please contact the authors if you need them. Put the case files (`*mw*.npy`) under `DATA/fireData/`. The loader uses the temperature channel only, removes duplicate cases and splits the data by case. For this dataset, `results/` contains evaluation statistics only.
 
 ## License and citation
 
-Code, configuration and documentation: [MIT](LICENSE). Saved measurements, indexes and derived tables and plots: [CC BY 4.0](results/LICENSE). Upstream data and dependencies remain subject to their own terms. Cite the paper using [CITATION.cff](CITATION.cff). The DOI there identifies the paper; the archived copy of this release on Zenodo has its own DOI, shown on its record page.
+The code is released under the [MIT License](LICENSE) and the saved results in `results/` under [CC BY 4.0](results/LICENSE). The datasets keep their own terms.
+
+If you use this code or the results, please cite our paper (also in [CITATION.cff](CITATION.cff)):
+
+```bibtex
+@inproceedings{sun2027trident,
+  title     = {{TRIDENT}: Geometry-Aware Field Reconstruction from Sparse Sensors with Inference-Time Physics and Adaptive Sensing},
+  author    = {Sun, Yongqiang and Chen, Tao and Luo, Daobin and Zhang, Weishan and Liu, Wenbin and Li, Xiaoli and Zhang, Wei},
+  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)},
+  year      = {2027},
+  publisher = {ACM},
+  doi       = {10.1145/3862868.3871696}
+}
+```

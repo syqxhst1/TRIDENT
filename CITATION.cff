@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the TRIDENT paper and identify release v1.0 when using this software or its results."
+message: "If you use this code or the saved results, please cite our paper."
 type: software
 title: "TRIDENT: Geometry-Aware Field Reconstruction from Sparse Sensors with Inference-Time Physics and Adaptive Sensing"
 version: "1.0"
+doi: "10.5281/zenodo.25454685"
+repository-code: "https://github.com/syqxhst1/TRIDENT"
 license: MIT
 authors:
   - family-names: "Sun"
