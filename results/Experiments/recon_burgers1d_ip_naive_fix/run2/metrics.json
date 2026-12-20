@@ -1,0 +1,35 @@
+{
+  "pde": "burgers1d",
+  "n_sensors": 100,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rows": {
+    "TRIDENT-physics(naive)": {
+      "s50": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 6.1855316162109375
+      },
+      "s100": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 6.048096550835504
+      },
+      "s200": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 6.062144703335233
+      },
+      "params": 873554
+    }
+  }
+}

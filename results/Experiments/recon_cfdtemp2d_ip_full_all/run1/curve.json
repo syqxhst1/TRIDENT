@@ -1,0 +1,626 @@
+{
+  "pde": "cfdtemp2d",
+  "curves": {
+    "TRIDENT-no-physics": [
+      {
+        "step": 0,
+        "val_relL2": 3.560756206512451,
+        "diag": null
+      },
+      {
+        "step": 2000,
+        "val_relL2": 0.22058334946632385,
+        "diag": null
+      },
+      {
+        "step": 4000,
+        "val_relL2": 0.15447978675365448,
+        "diag": null
+      },
+      {
+        "step": 6000,
+        "val_relL2": 0.16891464591026306,
+        "diag": null
+      },
+      {
+        "step": 8000,
+        "val_relL2": 0.14913082122802734,
+        "diag": null
+      },
+      {
+        "step": 10000,
+        "val_relL2": 0.1370406150817871,
+        "diag": null
+      },
+      {
+        "step": 12000,
+        "val_relL2": 0.13467250764369965,
+        "diag": null
+      },
+      {
+        "step": 14000,
+        "val_relL2": 0.1363976001739502,
+        "diag": null
+      },
+      {
+        "step": 16000,
+        "val_relL2": 0.12634043395519257,
+        "diag": null
+      },
+      {
+        "step": 18000,
+        "val_relL2": 0.14898766577243805,
+        "diag": null
+      },
+      {
+        "step": 20000,
+        "val_relL2": 0.13527676463127136,
+        "diag": null
+      },
+      {
+        "step": 22000,
+        "val_relL2": 0.1284317523241043,
+        "diag": null
+      },
+      {
+        "step": 24000,
+        "val_relL2": 0.1383505016565323,
+        "diag": null
+      },
+      {
+        "step": 26000,
+        "val_relL2": 0.11648807674646378,
+        "diag": null
+      },
+      {
+        "step": 28000,
+        "val_relL2": 0.13553233444690704,
+        "diag": null
+      },
+      {
+        "step": 30000,
+        "val_relL2": 0.12202726304531097,
+        "diag": null
+      },
+      {
+        "step": 32000,
+        "val_relL2": 0.11301932483911514,
+        "diag": null
+      },
+      {
+        "step": 34000,
+        "val_relL2": 0.1115138977766037,
+        "diag": null
+      },
+      {
+        "step": 36000,
+        "val_relL2": 0.1107838898897171,
+        "diag": null
+      },
+      {
+        "step": 38000,
+        "val_relL2": 0.105860635638237,
+        "diag": null
+      },
+      {
+        "step": 40000,
+        "val_relL2": 0.10288606584072113,
+        "diag": null
+      },
+      {
+        "step": 42000,
+        "val_relL2": 0.1056690663099289,
+        "diag": null
+      },
+      {
+        "step": 44000,
+        "val_relL2": 0.10191889107227325,
+        "diag": null
+      },
+      {
+        "step": 46000,
+        "val_relL2": 0.10726697742938995,
+        "diag": null
+      },
+      {
+        "step": 48000,
+        "val_relL2": 0.10043302923440933,
+        "diag": null
+      },
+      {
+        "step": 50000,
+        "val_relL2": 0.1011257916688919,
+        "diag": null
+      },
+      {
+        "step": 52000,
+        "val_relL2": 0.09871438145637512,
+        "diag": null
+      },
+      {
+        "step": 54000,
+        "val_relL2": 0.09748714417219162,
+        "diag": null
+      },
+      {
+        "step": 56000,
+        "val_relL2": 0.09616206586360931,
+        "diag": null
+      },
+      {
+        "step": 58000,
+        "val_relL2": 0.09865900129079819,
+        "diag": null
+      },
+      {
+        "step": 60000,
+        "val_relL2": 0.09357834607362747,
+        "diag": null
+      },
+      {
+        "step": 62000,
+        "val_relL2": 0.09618358314037323,
+        "diag": null
+      },
+      {
+        "step": 64000,
+        "val_relL2": 0.09166878461837769,
+        "diag": null
+      },
+      {
+        "step": 66000,
+        "val_relL2": 0.09193889051675797,
+        "diag": null
+      },
+      {
+        "step": 68000,
+        "val_relL2": 0.09243118762969971,
+        "diag": null
+      },
+      {
+        "step": 70000,
+        "val_relL2": 0.09150852262973785,
+        "diag": null
+      },
+      {
+        "step": 72000,
+        "val_relL2": 0.0911683440208435,
+        "diag": null
+      },
+      {
+        "step": 74000,
+        "val_relL2": 0.09128288924694061,
+        "diag": null
+      },
+      {
+        "step": 76000,
+        "val_relL2": 0.09058663994073868,
+        "diag": null
+      },
+      {
+        "step": 78000,
+        "val_relL2": 0.09049983322620392,
+        "diag": null
+      },
+      {
+        "step": 79999,
+        "val_relL2": 0.09059321135282516,
+        "diag": null
+      }
+    ],
+    "Senseiver (reimpl.)": [
+      {
+        "step": 0,
+        "val_relL2": 5.612048149108887,
+        "diag": null
+      },
+      {
+        "step": 2000,
+        "val_relL2": 0.15640781819820404,
+        "diag": null
+      },
+      {
+        "step": 4000,
+        "val_relL2": 0.1735258251428604,
+        "diag": null
+      },
+      {
+        "step": 6000,
+        "val_relL2": 0.1660604327917099,
+        "diag": null
+      },
+      {
+        "step": 8000,
+        "val_relL2": 0.14188386499881744,
+        "diag": null
+      },
+      {
+        "step": 10000,
+        "val_relL2": 0.1519813984632492,
+        "diag": null
+      },
+      {
+        "step": 12000,
+        "val_relL2": 0.13899263739585876,
+        "diag": null
+      },
+      {
+        "step": 14000,
+        "val_relL2": 0.13799700140953064,
+        "diag": null
+      },
+      {
+        "step": 16000,
+        "val_relL2": 0.13785091042518616,
+        "diag": null
+      },
+      {
+        "step": 18000,
+        "val_relL2": 0.15984322130680084,
+        "diag": null
+      },
+      {
+        "step": 20000,
+        "val_relL2": 0.13545379042625427,
+        "diag": null
+      },
+      {
+        "step": 22000,
+        "val_relL2": 0.13506412506103516,
+        "diag": null
+      },
+      {
+        "step": 24000,
+        "val_relL2": 0.13722917437553406,
+        "diag": null
+      },
+      {
+        "step": 26000,
+        "val_relL2": 0.14036738872528076,
+        "diag": null
+      },
+      {
+        "step": 28000,
+        "val_relL2": 0.15251290798187256,
+        "diag": null
+      },
+      {
+        "step": 30000,
+        "val_relL2": 0.14382514357566833,
+        "diag": null
+      },
+      {
+        "step": 32000,
+        "val_relL2": 0.1538691520690918,
+        "diag": null
+      },
+      {
+        "step": 34000,
+        "val_relL2": 0.13667528331279755,
+        "diag": null
+      },
+      {
+        "step": 36000,
+        "val_relL2": 0.14541436731815338,
+        "diag": null
+      },
+      {
+        "step": 38000,
+        "val_relL2": 0.13465666770935059,
+        "diag": null
+      },
+      {
+        "step": 40000,
+        "val_relL2": 0.15065690875053406,
+        "diag": null
+      },
+      {
+        "step": 42000,
+        "val_relL2": 0.13835357129573822,
+        "diag": null
+      },
+      {
+        "step": 44000,
+        "val_relL2": 0.13838662207126617,
+        "diag": null
+      },
+      {
+        "step": 46000,
+        "val_relL2": 0.13418009877204895,
+        "diag": null
+      },
+      {
+        "step": 48000,
+        "val_relL2": 0.1435212343931198,
+        "diag": null
+      },
+      {
+        "step": 50000,
+        "val_relL2": 0.13432422280311584,
+        "diag": null
+      },
+      {
+        "step": 52000,
+        "val_relL2": 0.13492652773857117,
+        "diag": null
+      },
+      {
+        "step": 54000,
+        "val_relL2": 0.13438840210437775,
+        "diag": null
+      },
+      {
+        "step": 56000,
+        "val_relL2": 0.1354338824748993,
+        "diag": null
+      },
+      {
+        "step": 58000,
+        "val_relL2": 0.13533255457878113,
+        "diag": null
+      },
+      {
+        "step": 60000,
+        "val_relL2": 0.1354491263628006,
+        "diag": null
+      },
+      {
+        "step": 62000,
+        "val_relL2": 0.13756196200847626,
+        "diag": null
+      },
+      {
+        "step": 64000,
+        "val_relL2": 0.13461481034755707,
+        "diag": null
+      },
+      {
+        "step": 66000,
+        "val_relL2": 0.13485212624073029,
+        "diag": null
+      },
+      {
+        "step": 68000,
+        "val_relL2": 0.13522754609584808,
+        "diag": null
+      },
+      {
+        "step": 70000,
+        "val_relL2": 0.1346655786037445,
+        "diag": null
+      },
+      {
+        "step": 72000,
+        "val_relL2": 0.1344926506280899,
+        "diag": null
+      },
+      {
+        "step": 74000,
+        "val_relL2": 0.13508087396621704,
+        "diag": null
+      },
+      {
+        "step": 76000,
+        "val_relL2": 0.1346518099308014,
+        "diag": null
+      },
+      {
+        "step": 78000,
+        "val_relL2": 0.13486197590827942,
+        "diag": null
+      },
+      {
+        "step": 79999,
+        "val_relL2": 0.1347169727087021,
+        "diag": null
+      }
+    ],
+    "ANP (reimpl.)": [
+      {
+        "step": 0,
+        "val_relL2": 3.2738609313964844,
+        "diag": null
+      },
+      {
+        "step": 2000,
+        "val_relL2": 0.15467780828475952,
+        "diag": null
+      },
+      {
+        "step": 4000,
+        "val_relL2": 0.15671364963054657,
+        "diag": null
+      },
+      {
+        "step": 6000,
+        "val_relL2": 0.15751835703849792,
+        "diag": null
+      },
+      {
+        "step": 8000,
+        "val_relL2": 0.1524425595998764,
+        "diag": null
+      },
+      {
+        "step": 10000,
+        "val_relL2": 0.12375371158123016,
+        "diag": null
+      },
+      {
+        "step": 12000,
+        "val_relL2": 0.13437320291996002,
+        "diag": null
+      },
+      {
+        "step": 14000,
+        "val_relL2": 0.12209238857030869,
+        "diag": null
+      },
+      {
+        "step": 16000,
+        "val_relL2": 0.17527064681053162,
+        "diag": null
+      },
+      {
+        "step": 18000,
+        "val_relL2": 0.11052920669317245,
+        "diag": null
+      },
+      {
+        "step": 20000,
+        "val_relL2": 0.11517605930566788,
+        "diag": null
+      },
+      {
+        "step": 22000,
+        "val_relL2": 0.12038902938365936,
+        "diag": null
+      },
+      {
+        "step": 24000,
+        "val_relL2": 0.10764984786510468,
+        "diag": null
+      },
+      {
+        "step": 26000,
+        "val_relL2": 0.10984866321086884,
+        "diag": null
+      },
+      {
+        "step": 28000,
+        "val_relL2": 0.12308003753423691,
+        "diag": null
+      },
+      {
+        "step": 30000,
+        "val_relL2": 0.10504062473773956,
+        "diag": null
+      },
+      {
+        "step": 32000,
+        "val_relL2": 0.10981523990631104,
+        "diag": null
+      },
+      {
+        "step": 34000,
+        "val_relL2": 0.11070305109024048,
+        "diag": null
+      },
+      {
+        "step": 36000,
+        "val_relL2": 0.11126470565795898,
+        "diag": null
+      },
+      {
+        "step": 38000,
+        "val_relL2": 0.10560303926467896,
+        "diag": null
+      },
+      {
+        "step": 40000,
+        "val_relL2": 0.0973864421248436,
+        "diag": null
+      },
+      {
+        "step": 42000,
+        "val_relL2": 0.10450887680053711,
+        "diag": null
+      },
+      {
+        "step": 44000,
+        "val_relL2": 0.09555355459451675,
+        "diag": null
+      },
+      {
+        "step": 46000,
+        "val_relL2": 0.09882612526416779,
+        "diag": null
+      },
+      {
+        "step": 48000,
+        "val_relL2": 0.09743151068687439,
+        "diag": null
+      },
+      {
+        "step": 50000,
+        "val_relL2": 0.09849927574396133,
+        "diag": null
+      },
+      {
+        "step": 52000,
+        "val_relL2": 0.0949406772851944,
+        "diag": null
+      },
+      {
+        "step": 54000,
+        "val_relL2": 0.09460943192243576,
+        "diag": null
+      },
+      {
+        "step": 56000,
+        "val_relL2": 0.09232629090547562,
+        "diag": null
+      },
+      {
+        "step": 58000,
+        "val_relL2": 0.0938921719789505,
+        "diag": null
+      },
+      {
+        "step": 60000,
+        "val_relL2": 0.09146200120449066,
+        "diag": null
+      },
+      {
+        "step": 62000,
+        "val_relL2": 0.0926194041967392,
+        "diag": null
+      },
+      {
+        "step": 64000,
+        "val_relL2": 0.09051396697759628,
+        "diag": null
+      },
+      {
+        "step": 66000,
+        "val_relL2": 0.09082740545272827,
+        "diag": null
+      },
+      {
+        "step": 68000,
+        "val_relL2": 0.09002586454153061,
+        "diag": null
+      },
+      {
+        "step": 70000,
+        "val_relL2": 0.09032370150089264,
+        "diag": null
+      },
+      {
+        "step": 72000,
+        "val_relL2": 0.08993970602750778,
+        "diag": null
+      },
+      {
+        "step": 74000,
+        "val_relL2": 0.08961592614650726,
+        "diag": null
+      },
+      {
+        "step": 76000,
+        "val_relL2": 0.08967284113168716,
+        "diag": null
+      },
+      {
+        "step": 78000,
+        "val_relL2": 0.08999003469944,
+        "diag": null
+      },
+      {
+        "step": 79999,
+        "val_relL2": 0.0900583490729332,
+        "diag": null
+      }
+    ]
+  }
+}

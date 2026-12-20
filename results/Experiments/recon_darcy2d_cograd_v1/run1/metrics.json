@@ -1,0 +1,75 @@
+{
+  "pde": "darcy2d",
+  "n_sensors": 100,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rows": {
+    "TRIDENT-no-physics": {
+      "relL2": 0.02134101465344429,
+      "maxErr": 0.03195643052458763,
+      "cov90": 0.9000271267361111,
+      "err_sig_corr": 0.6695914707801934,
+      "t_ms": 2.1392186482747393,
+      "params": 661890
+    },
+    "TRIDENT-physics(naive)": {
+      "relL2": 0.2681734263896942,
+      "maxErr": 0.1330670714378357,
+      "cov90": 0.9566270616319444,
+      "err_sig_corr": 0.7191846181007691,
+      "t_ms": 2.394964959886339,
+      "params": 661890
+    },
+    "TRIDENT-CoGrad (ours)": {
+      "relL2": 0.04316944628953934,
+      "maxErr": 0.04731040075421333,
+      "cov90": 0.9011311848958333,
+      "err_sig_corr": 0.6570240271373531,
+      "t_ms": 2.1939701504177513,
+      "params": 661890
+    },
+    "Interp-linear": {
+      "relL2": 0.13051214124349472,
+      "maxErr": 0.17402484903448365,
+      "cov90": null,
+      "err_sig_corr": null,
+      "t_ms": 4.7655026117960615,
+      "params": 0
+    },
+    "Interp-nearest(Voronoi)": {
+      "relL2": 0.19822311751419971,
+      "maxErr": 0.18654875598666776,
+      "cov90": null,
+      "err_sig_corr": null,
+      "t_ms": 0.944987932840983,
+      "params": 0
+    },
+    "Interp-RBF": {
+      "relL2": 0.061807700942661886,
+      "maxErr": 0.073982887986781,
+      "cov90": null,
+      "err_sig_corr": null,
+      "t_ms": 4.371711942884657,
+      "params": 0
+    },
+    "GappyPOD": {
+      "relL2": 0.03375789523124695,
+      "maxErr": 0.034346744418144226,
+      "cov90": null,
+      "err_sig_corr": null,
+      "t_ms": 0.2040200763278537,
+      "params": 0
+    },
+    "PINN (per-instance)": {
+      "relL2": 0.5067503452301025,
+      "maxErr": 0.19051462411880493,
+      "cov90": null,
+      "err_sig_corr": null,
+      "t_ms": 14348.195393880209,
+      "params": 0
+    }
+  }
+}

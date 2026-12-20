@@ -1,0 +1,108 @@
+{
+  "pde": "darcy2d",
+  "ckpt": "Experiments/recon_darcy2d_seed_darcy_s2234/run1/model_nophys.pt",
+  "blocks": [
+    {
+      "relL2_before": 0.041642963886260986,
+      "relL2_after": 0.03814634308218956,
+      "change_pct": -8.39666748046875,
+      "accept_rate": 0.9888888888888889,
+      "harm_rate_all": 0.12222222222222222,
+      "harm_rate_given_accept": 0.12359550561797752,
+      "worst_field_change_pct": 28.29841423034668,
+      "n_fields": 90,
+      "test": "baseline",
+      "S": 25,
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.01210904773324728,
+      "relL2_after": 0.010484473779797554,
+      "change_pct": -13.416200637817383,
+      "accept_rate": 1.0,
+      "harm_rate_all": 0.18888888888888888,
+      "harm_rate_given_accept": 0.18888888888888888,
+      "worst_field_change_pct": 71.38296508789062,
+      "n_fields": 90,
+      "test": "baseline",
+      "S": 100,
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.2603994607925415,
+      "relL2_after": 0.2568516433238983,
+      "change_pct": -1.362454891204834,
+      "accept_rate": 0.9888888888888889,
+      "harm_rate_all": 0.044444444444444446,
+      "harm_rate_given_accept": 0.0449438202247191,
+      "worst_field_change_pct": 1.2567877769470215,
+      "n_fields": 90,
+      "test": "clustered",
+      "S": 25,
+      "layout": "clustered",
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.21670988202095032,
+      "relL2_after": 0.21298694610595703,
+      "change_pct": -1.7179369926452637,
+      "accept_rate": 1.0,
+      "harm_rate_all": 0.07777777777777778,
+      "harm_rate_given_accept": 0.07777777777777778,
+      "worst_field_change_pct": 4.430079460144043,
+      "n_fields": 90,
+      "test": "clustered",
+      "S": 100,
+      "layout": "clustered",
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.041642963886260986,
+      "relL2_after": 0.03814634308218956,
+      "change_pct": -8.39666748046875,
+      "accept_rate": 0.9888888888888889,
+      "harm_rate_all": 0.12222222222222222,
+      "harm_rate_given_accept": 0.12359550561797752,
+      "worst_field_change_pct": 28.29841423034668,
+      "n_fields": 90,
+      "test": "perturb",
+      "S": 25,
+      "delta": 0.0,
+      "rho_code": 3.927613194624814,
+      "holdout_guard": {
+        "relL2_before": 0.043492283672094345,
+        "relL2_after": 0.041861891746520996,
+        "change_pct": -3.7486910820007324,
+        "accept_rate": 0.6666666666666666,
+        "harm_rate_all": 0.12222222222222222,
+        "harm_rate_given_accept": 0.18333333333333332,
+        "worst_field_change_pct": 24.89938735961914,
+        "n_fields": 90
+      }
+    },
+    {
+      "relL2_before": 0.01210904773324728,
+      "relL2_after": 0.010484473779797554,
+      "change_pct": -13.416200637817383,
+      "accept_rate": 1.0,
+      "harm_rate_all": 0.18888888888888888,
+      "harm_rate_given_accept": 0.18888888888888888,
+      "worst_field_change_pct": 71.38296508789062,
+      "n_fields": 90,
+      "test": "perturb",
+      "S": 100,
+      "delta": 0.0,
+      "rho_code": 3.927613194624814,
+      "holdout_guard": {
+        "relL2_before": 0.011860419996082783,
+        "relL2_after": 0.01033690944314003,
+        "change_pct": -12.845331192016602,
+        "accept_rate": 0.7777777777777778,
+        "harm_rate_all": 0.12222222222222222,
+        "harm_rate_given_accept": 0.15714285714285714,
+        "worst_field_change_pct": 40.51936721801758,
+        "n_fields": 90
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+-r requirements-figures.txt
+scipy==1.15.3
+h5py==3.12.1
+torch==2.10.0

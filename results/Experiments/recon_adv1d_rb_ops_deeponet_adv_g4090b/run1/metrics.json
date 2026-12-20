@@ -1,0 +1,21 @@
+{
+  "pde": "adv1d",
+  "n_sensors": 100,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rows": {
+    "DeepONet (reimpl.) [fixed layout]": {
+      "s100": {
+        "relL2": 0.01948694698512554,
+        "maxErr": 0.052955467253923416,
+        "cov90": 0.9728451797385621,
+        "err_sig_corr": null,
+        "t_ms": 0.24976995256212023
+      },
+      "params": 239874
+    }
+  }
+}

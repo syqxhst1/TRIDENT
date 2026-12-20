@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Please cite the TRIDENT paper and identify release v1.0 when using this software or its results."
+type: software
+title: "TRIDENT: Geometry-Aware Field Reconstruction from Sparse Sensors with Inference-Time Physics and Adaptive Sensing"
+version: "1.0"
+license: MIT
+authors:
+  - family-names: "Sun"
+    given-names: "Yongqiang"
+  - family-names: "Chen"
+    given-names: "Tao"
+  - family-names: "Luo"
+    given-names: "Daobin"
+  - family-names: "Zhang"
+    given-names: "Weishan"
+  - family-names: "Liu"
+    given-names: "Wenbin"
+  - family-names: "Li"
+    given-names: "Xiaoli"
+  - family-names: "Zhang"
+    given-names: "Wei"
+preferred-citation:
+  type: conference-paper
+  title: "TRIDENT: Geometry-Aware Field Reconstruction from Sparse Sensors with Inference-Time Physics and Adaptive Sensing"
+  authors:
+    - family-names: "Sun"
+      given-names: "Yongqiang"
+    - family-names: "Chen"
+      given-names: "Tao"
+    - family-names: "Luo"
+      given-names: "Daobin"
+    - family-names: "Zhang"
+      given-names: "Weishan"
+    - family-names: "Liu"
+      given-names: "Wenbin"
+    - family-names: "Li"
+      given-names: "Xiaoli"
+    - family-names: "Zhang"
+      given-names: "Wei"
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1"
+  year: 2027
+  doi: "10.1145/3862868.3871696"

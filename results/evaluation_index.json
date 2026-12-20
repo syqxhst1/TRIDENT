@@ -1,0 +1,653 @@
+[
+  {
+    "file": "results/Experiments/active_adv1d_active_v2/run1/active.json",
+    "sha256": "2764987042e411b4d7e19e84baa037be293fc73711f3d677e568feebe25a9ce5",
+    "category": "active_sensing",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "ca463fb0f484c70058258ab5d8c689397391e9ef2a22a3d2f6473c848a2bcc7d"
+  },
+  {
+    "file": "results/Experiments/active_adv1d_active_v3/run1/active.json",
+    "sha256": "230fe88f6fecd96f6bb93816c043dda0885a2b301c17c17ded4bf227d6fdc257",
+    "category": "active_sensing",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "5179329ed8ba3ec77e97ec348bed2ff1cc1589b8759aed44436894a727915cd6"
+  },
+  {
+    "file": "results/Experiments/active_adv1d_ip_active/run1/active.json",
+    "sha256": "164fe16ff85718c626c35e5db3ce230de9762f299d3d08dc60057abe74dd28fc",
+    "category": "active_sensing",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "7363e478dce91ff0b3fc33a7df21270affeb9c899b417a579d6dbd42773cc668"
+  },
+  {
+    "file": "results/Experiments/active_burgers1d_active_v2/run1/active.json",
+    "sha256": "b16f077c06653bd5b27c7ddc872ec0a3281cff77f3cafa33969a44fef9c47bbe",
+    "category": "active_sensing",
+    "pde": "burgers1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "af8cd9e60c940046a99fc594a253310d8bcf296bfa20616ccb0fdf80fc420e2b"
+  },
+  {
+    "file": "results/Experiments/active_burgers1d_active_v3/run1/active.json",
+    "sha256": "94b7b39088750f1c55bc116cecf51ad0bb8a7c3e6f82c74c35132cba57d37750",
+    "category": "active_sensing",
+    "pde": "burgers1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "60e3e41944bcad120aa89af7229848005fb8528942ae3e37cff68fdeaa68948e"
+  },
+  {
+    "file": "results/Experiments/active_burgers1d_ip_active/run1/active.json",
+    "sha256": "52047a84350235d2498f2c1cdd619a1bfe17bb8d4f3d17201582a2c820b93843",
+    "category": "active_sensing",
+    "pde": "burgers1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "884b6dbbb6ea1d039f1f65a1bdbf3f78c83e569e454e240606d2b4615ec14f77"
+  },
+  {
+    "file": "results/Experiments/active_darcy2d_abl_nobias_active/run1/active.json",
+    "sha256": "0d21a7a2a419aca70daa6cf3da9f6f2ac2c7393a38c767fbbcd03ed5e6bf8366",
+    "category": "active_sensing",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "ed8a32a5f6c37ed2984dbb22af5374104463398a394daf5f5c18e2c7c53f07c6"
+  },
+  {
+    "file": "results/Experiments/active_darcy2d_active_v1/run1/active.json",
+    "sha256": "12a340ad654dd709f2b6a70e95aec256d91bb5f51509914db1460eada4940112",
+    "category": "active_sensing",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "fdb6209d3e661aeed64412479fb52594118b7bb9d75cb88a25e22bc33b850f31"
+  },
+  {
+    "file": "results/Experiments/active_darcy2d_active_v2/run1/active.json",
+    "sha256": "94f54a598c69f48e52fd073ad048e31caf3313b605daa4167095304648b07bbb",
+    "category": "active_sensing",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "e3bbc83207d6884a1d742e9f495ff739f85e37975888d5d971b83aa0f7139d1c"
+  },
+  {
+    "file": "results/Experiments/active_darcy2d_active_v3/run1/active.json",
+    "sha256": "ad97338ab6f7e61611933b02dbaea824169c7c2d8090408749020ad67830f079",
+    "category": "active_sensing",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "56e753b35a4b1d480932716893daca274d4a476618b442f2bc717309df4dbe12"
+  },
+  {
+    "file": "results/Experiments/active_darcy2d_ip_active/run1/active.json",
+    "sha256": "7a8f86b3cdee9d9b54f1007f7ea01f3952c8d83f8017a7c8a420a66699048844",
+    "category": "active_sensing",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "c01922e2c3e75e744152129a18ae75ab70e9b3bcdbff802a3c45c5f6a256a7c1"
+  },
+  {
+    "file": "results/Experiments/active_firetemp2d_ip_active/run1/active.json",
+    "sha256": "01a99b2fd816fc1a8eafd4b153e86a54b5cedf3fa9526d07ec4c6b3471584b7e",
+    "category": "active_sensing",
+    "pde": "firetemp2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "caecfe6b5f4947b493d868453a53f460c35bff28db066ef036ea9d547cedaf83"
+  },
+  {
+    "file": "results/Experiments/active_firetemp2d_ip_active_v2/run1/active.json",
+    "sha256": "713a5daa7d2c11266ee8c8482b771c5d8b65fdeef6c0fdb3fc590db1878d184d",
+    "category": "active_sensing",
+    "pde": "firetemp2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "fab687ca07106c631e7606c6b992f7db38dce3a7d55a2d517ce169cb58eaf337"
+  },
+  {
+    "file": "results/Experiments/active_firetemp2d_ip_active_v3/run1/active.json",
+    "sha256": "211d90c8bf44edfe3203c19bd42a059bf357d8a1c686c4b83014ea5bcb82e67b",
+    "category": "active_sensing",
+    "pde": "firetemp2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "ab5f8dce34ee7f686241280430792d8ff5c1d79f54478ede26e4b63a2a9a8bac"
+  },
+  {
+    "file": "results/Experiments/active_reacdiff1d_ip_active/run1/active.json",
+    "sha256": "9bd6e5a5d8070d4ea1d75039c89ec5005989b8e746dbfc1449b9aee96af097f6",
+    "category": "active_sensing",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "4b4c26f7efe6e6d6ce2b02985b393835ff2b902806643efb5352f219f978a6f0"
+  },
+  {
+    "file": "results/Experiments/active_reacdiff1d_ip_active/run2/active.json",
+    "sha256": "3e5c9f488cd219e37696f3c1c0c504add5ec460bce1524579e2af7e68bdff791",
+    "category": "active_sensing",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "d4c8e8398aa79768ada274e6d499b80712fa2ea018372512e33507efb9b94e08"
+  },
+  {
+    "file": "results/Experiments/active_swe2d_ip_active/run1/active.json",
+    "sha256": "5e59cfab4c5183788c25abda86d47545d56644a8cae5393be5fe2bf9e5153e02",
+    "category": "active_sensing",
+    "pde": "swe2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "51a7a000892b7f837e34ebcaa7a581a49af9c481e58c25622248215a7b07722c"
+  },
+  {
+    "file": "results/Experiments/active_temp2d_ip_active/run1/active.json",
+    "sha256": "86275d6ccf5cbf93299324213edff1ef295e1d7763a4be27ba198ee3a2454d72",
+    "category": "active_sensing",
+    "pde": "temp2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "e6b6eca5f1200ab61fca1aaaff4ca1b5d16617ce21c7a7316aa3b56ef79823fa"
+  },
+  {
+    "file": "results/Experiments/active_temp2d_ip_active/run2/active.json",
+    "sha256": "86275d6ccf5cbf93299324213edff1ef295e1d7763a4be27ba198ee3a2454d72",
+    "category": "active_sensing",
+    "pde": "temp2d",
+    "keys": [
+      "pde",
+      "counts",
+      "curves"
+    ],
+    "source_sha256": "e6b6eca5f1200ab61fca1aaaff4ca1b5d16617ce21c7a7316aa3b56ef79823fa"
+  },
+  {
+    "file": "results/Experiments/rebuttal/fire_percase_s1234.json",
+    "sha256": "4686336e74a307b68a78d87481c367e1f51834bcd74eae388b94fa917a19c478",
+    "category": "fire_per_case",
+    "pde": null,
+    "keys": [
+      "s20",
+      "s50",
+      "s100",
+      "s200"
+    ],
+    "source_sha256": "8de8f8b962df2e6e94e50af1f2ccbe85d94c1e5e5918ba1e7bd89f72b41584bd"
+  },
+  {
+    "file": "results/Experiments/rebuttal/fire_percase_s2234.json",
+    "sha256": "b4a93e4391bfb1aafac2521e5c316f7cc7a6ec883a8f8dc90a80bd45b5345d0f",
+    "category": "fire_per_case",
+    "pde": null,
+    "keys": [
+      "s20",
+      "s50",
+      "s100",
+      "s200"
+    ],
+    "source_sha256": "7e6111eefa25f17fdb0d4a79a11d517866eeb4dd392e80bc6a20da405d934f28"
+  },
+  {
+    "file": "results/Experiments/rebuttal/fire_percase_s3234.json",
+    "sha256": "7ab965a47b7e41a02800922661f375ff49ab1f5d3a6d4f6887dd4300f7fc1dce",
+    "category": "fire_per_case",
+    "pde": null,
+    "keys": [
+      "s20",
+      "s50",
+      "s100",
+      "s200"
+    ],
+    "source_sha256": "2cc19a0fbddac5df7de558ab62530437c2995b4d76e1d2fdaf0260a2cfc24ca5"
+  },
+  {
+    "file": "results/Experiments/rebuttal/gateoff/refine_darcy2d_darcy.json",
+    "sha256": "d998e71e0c83921d3f30b19281462b52757e937ea9531732dce09c4a00ee5565",
+    "category": "gateoff",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "blocks"
+    ],
+    "source_sha256": "861bf8d8e66705908955197851fe75886e1c4022363e8fe8e91b6fcc6907ad3e"
+  },
+  {
+    "file": "results/Experiments/rebuttal/gateoff/refine_reacdiff1d_rd_s1234.json",
+    "sha256": "e387c3d4bdd0e214c9b4952373c7ffa3d8c0b5537223e95c9d27a578b1c57501",
+    "category": "gateoff",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "blocks"
+    ],
+    "source_sha256": "2bbe2860bea0c136249f770af866a5279cbd1892a788788fe86eeb2d3224724b"
+  },
+  {
+    "file": "results/Experiments/rebuttal/gateoff/refine_reacdiff1d_rd_s2234.json",
+    "sha256": "785aed45836310ee3a953f1bcb5dfa265a8ebb6fc1cd90aa1345398ea5622790",
+    "category": "gateoff",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "blocks"
+    ],
+    "source_sha256": "f8205f56a72f7975e58f686662964f1265b88a4d2a7625a0548f88b2f2946fde"
+  },
+  {
+    "file": "results/Experiments/rebuttal/gateoff/refine_reacdiff1d_rd_s3234.json",
+    "sha256": "69fd510c5874071f6e6aa3691e7b9e2189e4ff99b5b4416c105262373501522f",
+    "category": "gateoff",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "blocks"
+    ],
+    "source_sha256": "de527c881b49fdf14c5712b35737114567b3b3c1a21641015203d15565c4110d"
+  },
+  {
+    "file": "results/Experiments/rebuttal/refine/refine_adv1d_N190.json",
+    "sha256": "4454c983bbf0a45e2e6326b3eb61cdd92de0d8924a62ba5ffb424e7a3308ac59",
+    "category": "refine",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "blocks"
+    ],
+    "source_sha256": "c759bdf746eb03c5fb53874145fe7a1953c0c2370c27e27f268a09f524d7e5c5"
+  },
+  {
+    "file": "results/Experiments/rebuttal/refine/refine_adv1d_N765.json",
+    "sha256": "3f8bd778bbcd4270ad5774407baab9962efe502954881156a897b6861aacd531",
+    "category": "refine",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "blocks"
+    ],
+    "source_sha256": "cf4ebb0d8c50f55b60e08887bd7516390f350c532d2f4f4fee42f500b75146e4"
+  },
+  {
+    "file": "results/Experiments/rebuttal/rho/rho_adv1d.json",
+    "sha256": "8fbcb056438b23aadebc2abe389005bb991a1eefd706f2744b90bd1a6285d73b",
+    "category": "rho",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "thresholds_checked",
+      "configs"
+    ],
+    "source_sha256": "5e08ef98cb263477b3bb22c5c7b6054c5029d5660f425419a439954c8bc27d2b"
+  },
+  {
+    "file": "results/Experiments/rebuttal/rho/rho_adv1d_perturb.json",
+    "sha256": "24bb87da77645aa529379497572c925c6cc0a59a9d3ac8345132b717c9ad4753",
+    "category": "rho",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "thresholds_checked",
+      "configs"
+    ],
+    "source_sha256": "ec65586a6c21f9d8cec1d2b7fb136dfeaf90115bfb5837184fc4ac48a08a492b"
+  },
+  {
+    "file": "results/Experiments/rebuttal/rho/rho_adv1d_perturb2.json",
+    "sha256": "27bb3bffadcaf9e7663bfa923d24b1c68cdf1855cb6fc42ab3a9a908c375afb1",
+    "category": "rho",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "thresholds_checked",
+      "configs"
+    ],
+    "source_sha256": "69eb3abc57d54a428491a80675d1d4ee60a1de46e18831dc999d6ef8724d63ca"
+  },
+  {
+    "file": "results/Experiments/rebuttal/rho/rho_burgers1d.json",
+    "sha256": "bf10feba73e54834567b3f37245726596847303bdd06210cce91b3b026a171fc",
+    "category": "rho",
+    "pde": "burgers1d",
+    "keys": [
+      "pde",
+      "thresholds_checked",
+      "configs"
+    ],
+    "source_sha256": "adc21126319545434d9604c4a61334a2effb1803fe20643ea37265540623ccba"
+  },
+  {
+    "file": "results/Experiments/rebuttal/rho/rho_darcy2d.json",
+    "sha256": "3559239742ddee8edfb130a49ed099c41afa1cc558fa669eac6df3bd76e53b91",
+    "category": "rho",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "thresholds_checked",
+      "configs"
+    ],
+    "source_sha256": "1526faf1f540d8f88b4aad107457ba8b514298692cfcb3406d6954dbd4f30a0d"
+  },
+  {
+    "file": "results/Experiments/rebuttal/rho/rho_reacdiff1d.json",
+    "sha256": "d331d967bb2319df00ef61c72493e3fd70f93f1e8d0cf6436fc7b08bdf485fe2",
+    "category": "rho",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "thresholds_checked",
+      "configs"
+    ],
+    "source_sha256": "9c211f6a88e07e24c7d670de8e28755715e2de8495fd417ad18b2db15ac566a4"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_adv1d_N190.json",
+    "sha256": "d56b1e9b112fadc15afd5cf4fa4c3066c3c63e7bb19544a7ba1a7457bf9f5a63",
+    "category": "uq",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "809c1d7b2a77ace3ac30573f67eb6d82eba6907e756762d0379f95ed19a3c8d1"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_adv1d_N765.json",
+    "sha256": "e613f3e0c60f85286ef58df679a640806f17d906182062d3fc49d208a79b7347",
+    "category": "uq",
+    "pde": "adv1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "65ccb17a6488722c0152e39b876de96c5232689933fc09bd8141607ee0c3f6f1"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_cfdtemp2d_big.json",
+    "sha256": "12e89eb32d8d73a9ee76b869695f603ce85469d5d38a9a0179078f6860ac40dd",
+    "category": "uq",
+    "pde": "cfdtemp2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "fb2e393d02706ca95cc972f59387a9857f9b908f121b1b2940b854b639843b6e"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_darcy2d_s2234.json",
+    "sha256": "d5a55d3943da3a1068fee79a8215c01f91aab3f0a67fb201c89bf3a776befd1f",
+    "category": "uq",
+    "pde": "darcy2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "8ebe09f596e9a1c137294f919c3e416de3ffc3bbaaf6b745490865f0d7e2cf9c"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_firetemp2d_s1234.json",
+    "sha256": "b0c0907c3a3724e99b04727a8a4960553934999c2015da7285051b6df1783bf3",
+    "category": "uq",
+    "pde": "firetemp2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "098c14d487f41b23cf5c380ff99a53626944f417ea8c9803621ec9883a87f343"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_firetemp2d_s2234.json",
+    "sha256": "0fbdd4a4f7b28bbd089053ccb57e462b6263ab4540894d34ad17f9a88e63e5a7",
+    "category": "uq",
+    "pde": "firetemp2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "595f9a9a2f1cceb7c87afb47d8cb96fc26fc1ba7e220751287bb6e98b1d7d01c"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_firetemp2d_s3234.json",
+    "sha256": "9b3c1f9d7deb8b73a0acaf3617b1c992b4ae43a438e3c139c34cfc8f45caca21",
+    "category": "uq",
+    "pde": "firetemp2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "9d92a65478bfad76e55a9416ea2a20ff7e7b2ddc581dd2b0046945d933a24f54"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_reacdiff1d_s1234.json",
+    "sha256": "b0376aa77a6024e6ab18ca871fe991f4bfcec6fe163b70d985448ca97a477c40",
+    "category": "uq",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "961f611bdd9bc2caef7c5d517ee08f66f78e69f60bd10bd81b8188bced244484"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_reacdiff1d_s2234.json",
+    "sha256": "30eea0a6216bcba56363451fdbe9d38b1f4aa86e5eeacd23898221ddbdb2bb1e",
+    "category": "uq",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "872ef149bd30fb56041833e9935b1710f56be03173a5e4a7bc09ccadc659de08"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_reacdiff1d_s3234.json",
+    "sha256": "c0b4c503cf093f519d8be623965ef1ad46df7ac6ca3ba966b4d00226b21a4790",
+    "category": "uq",
+    "pde": "reacdiff1d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "6ad920cbe7e95af6db165fca913341d570f9d3f831fc8ad92c5b6e521aaed5c2"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_swe2d_s1234.json",
+    "sha256": "7df20b1bc9357a925d6e9a864d795ab742ff36363126a3ba5d9e7b8c5bfa6f6a",
+    "category": "uq",
+    "pde": "swe2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "a50ddc6faa7d334201dc1459eb6b00454d439814fd91d9009609b91837f1a508"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_swe2d_s2234.json",
+    "sha256": "bd16d090898f55e248e73a00dcf4df8fcb3f012eee52c7c75012aa6a24eaa3b9",
+    "category": "uq",
+    "pde": "swe2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "d504ddc4a3d850979332757e31e9d8800498ef4de9f3a50d0aff4391895c25fe"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_swe2d_s3234.json",
+    "sha256": "071a7f07c91f39834e75b87d8f4b0fc125fdecc00ca9a4649b25ef11bded795f",
+    "category": "uq",
+    "pde": "swe2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "735e31e6116f848a1910293397333e8dede6844c037ba9498ba15d171c01a4c0"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_temp2d_s1234.json",
+    "sha256": "74e041f06c4dbdb8be50ec0933cf755a7fc99128451980d1133e5dd66511f4a9",
+    "category": "uq",
+    "pde": "temp2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "9d7afb7c97cdb3db6dc0f1c785c8e126ba999c30a8da664c299347b7d985d871"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_temp2d_s2234.json",
+    "sha256": "058f4391d8c2134e9ede5bd250a7aedd8eee5fce7d5b1725c55c110df8c15e8a",
+    "category": "uq",
+    "pde": "temp2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "14aee32bb3f0b6db0a7e786738e7393543fa99022f597c5d37cf2dd93c65ad50"
+  },
+  {
+    "file": "results/Experiments/rebuttal/uq/uq_temp2d_s3234.json",
+    "sha256": "3d0d5c4f647adca93ee4b3b11968c8769772a2138ccea53bfc7ccc020f1cf5b3",
+    "category": "uq",
+    "pde": "temp2d",
+    "keys": [
+      "pde",
+      "ckpt",
+      "data_std",
+      "rho_code",
+      "refine_scored",
+      "by_sensors"
+    ],
+    "source_sha256": "2f639803404e4d4ffb7d3ada96e1ea727c5f689e71b871d29c220f19dd840878"
+  }
+]

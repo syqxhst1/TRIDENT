@@ -1,0 +1,35 @@
+{
+  "pde": "adv1d",
+  "n_sensors": 100,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rows": {
+    "TRIDENT-physics(naive)": {
+      "s50": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 9.28497314453125
+      },
+      "s100": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 9.412156211005318
+      },
+      "s200": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 9.576058387756348
+      },
+      "params": 873554
+    }
+  }
+}

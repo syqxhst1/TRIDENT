@@ -1,0 +1,59 @@
+{
+  "pde": "darcy2d",
+  "n_sensors": 100,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rows": {
+    "TRIDENT-physics(naive)": {
+      "s25": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 4.242942068311903
+      },
+      "s50": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 4.1891362931993275
+      },
+      "s100": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 4.220808876885307
+      },
+      "params": 873554
+    },
+    "TRIDENT-CoGrad (ours)": {
+      "s25": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 4.312600029839409
+      },
+      "s50": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 4.255342483520508
+      },
+      "s100": {
+        "relL2": null,
+        "maxErr": null,
+        "cov90": 0.0,
+        "err_sig_corr": null,
+        "t_ms": 4.259427388509114
+      },
+      "params": 873554
+    }
+  }
+}

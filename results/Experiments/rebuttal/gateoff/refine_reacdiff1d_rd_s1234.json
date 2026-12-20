@@ -1,0 +1,108 @@
+{
+  "pde": "reacdiff1d",
+  "ckpt": "Experiments/recon_reacdiff1d_reseed_reacdiff1d_s1234/run1/model_nophys.pt",
+  "blocks": [
+    {
+      "relL2_before": 0.0859714150428772,
+      "relL2_after": 0.08537305891513824,
+      "change_pct": -0.6959915161132812,
+      "accept_rate": 0.9555555555555556,
+      "harm_rate_all": 0.3111111111111111,
+      "harm_rate_given_accept": 0.32558139534883723,
+      "worst_field_change_pct": 5.60300350189209,
+      "n_fields": 90,
+      "test": "baseline",
+      "S": 25,
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.06021232157945633,
+      "relL2_after": 0.059493906795978546,
+      "change_pct": -1.1931359767913818,
+      "accept_rate": 0.9666666666666667,
+      "harm_rate_all": 0.28888888888888886,
+      "harm_rate_given_accept": 0.2988505747126437,
+      "worst_field_change_pct": 13.57119083404541,
+      "n_fields": 90,
+      "test": "baseline",
+      "S": 100,
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.1006603017449379,
+      "relL2_after": 0.10068976134061813,
+      "change_pct": 0.029265880584716797,
+      "accept_rate": 0.9666666666666667,
+      "harm_rate_all": 0.4444444444444444,
+      "harm_rate_given_accept": 0.45977011494252873,
+      "worst_field_change_pct": 7.384133338928223,
+      "n_fields": 90,
+      "test": "clustered",
+      "S": 25,
+      "layout": "clustered",
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.09105029702186584,
+      "relL2_after": 0.09037407487630844,
+      "change_pct": -0.7426917552947998,
+      "accept_rate": 0.9333333333333333,
+      "harm_rate_all": 0.3333333333333333,
+      "harm_rate_given_accept": 0.35714285714285715,
+      "worst_field_change_pct": 12.016857147216797,
+      "n_fields": 90,
+      "test": "clustered",
+      "S": 100,
+      "layout": "clustered",
+      "tol": 1.0
+    },
+    {
+      "relL2_before": 0.0859714150428772,
+      "relL2_after": 0.08537305891513824,
+      "change_pct": -0.6959915161132812,
+      "accept_rate": 0.9555555555555556,
+      "harm_rate_all": 0.3111111111111111,
+      "harm_rate_given_accept": 0.32558139534883723,
+      "worst_field_change_pct": 5.60300350189209,
+      "n_fields": 90,
+      "test": "perturb",
+      "S": 25,
+      "delta": 0.0,
+      "rho_code": 1.2967851373572346,
+      "holdout_guard": {
+        "relL2_before": 0.08395146578550339,
+        "relL2_after": 0.08374523371458054,
+        "change_pct": -0.24565458297729492,
+        "accept_rate": 0.6777777777777778,
+        "harm_rate_all": 0.2777777777777778,
+        "harm_rate_given_accept": 0.4098360655737705,
+        "worst_field_change_pct": 3.941500186920166,
+        "n_fields": 90
+      }
+    },
+    {
+      "relL2_before": 0.06021232157945633,
+      "relL2_after": 0.059493906795978546,
+      "change_pct": -1.1931359767913818,
+      "accept_rate": 0.9666666666666667,
+      "harm_rate_all": 0.28888888888888886,
+      "harm_rate_given_accept": 0.2988505747126437,
+      "worst_field_change_pct": 13.57119083404541,
+      "n_fields": 90,
+      "test": "perturb",
+      "S": 100,
+      "delta": 0.0,
+      "rho_code": 1.2967851373572346,
+      "holdout_guard": {
+        "relL2_before": 0.06019964814186096,
+        "relL2_after": 0.059938717633485794,
+        "change_pct": -0.4334390163421631,
+        "accept_rate": 0.5666666666666667,
+        "harm_rate_all": 0.15555555555555556,
+        "harm_rate_given_accept": 0.27450980392156865,
+        "worst_field_change_pct": 11.681497573852539,
+        "n_fields": 90
+      }
+    }
+  ]
+}

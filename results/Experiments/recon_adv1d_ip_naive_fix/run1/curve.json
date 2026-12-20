@@ -1,0 +1,212 @@
+{
+  "pde": "adv1d",
+  "curves": {
+    "TRIDENT-physics(naive)": [
+      {
+        "step": 0,
+        "val_relL2": 1.416158676147461,
+        "diag": null
+      },
+      {
+        "step": 2000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 4000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 6000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 8000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 10000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 12000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 14000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 16000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 18000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 20000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 22000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 24000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 26000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 28000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 30000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 32000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 34000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 36000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 38000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 40000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 42000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 44000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 46000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 48000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 50000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 52000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 54000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 56000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 58000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 60000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 62000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 64000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 66000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 68000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 70000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 72000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 74000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 76000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 78000,
+        "val_relL2": null,
+        "diag": null
+      },
+      {
+        "step": 79999,
+        "val_relL2": null,
+        "diag": null
+      }
+    ]
+  }
+}
